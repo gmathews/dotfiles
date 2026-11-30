@@ -25,7 +25,7 @@ return {
 			},
 			filters = {
 				dotfiles = true,
-				custom = { "node_modules" },
+				custom = { "node_modules", "__pycache__" },
 			},
 		},
 	},

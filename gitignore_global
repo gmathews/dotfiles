@@ -18,3 +18,5 @@ tags
 .tags
 .ctags
 .ignore
+
+**/.claude/settings.local.json

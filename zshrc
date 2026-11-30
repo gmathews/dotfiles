@@ -30,7 +30,7 @@ export EDITOR=nvim
 export VISUAL=nvim
 
 # Paths
-export PATH="$HOME/.dotnet/tools:$HOME/.local/bin:$HOMEBREW_PREFIX/opt/ncurses/bin:$PATH"
+export PATH="$HOME/.dotnet/tools:$HOME/.local/bin:$HOMEBREW_PREFIX/opt/ncurses/bin:/usr/local/bin:$PATH"
 eval "$(fnm env --use-on-cd)"
 
 # Search current history
